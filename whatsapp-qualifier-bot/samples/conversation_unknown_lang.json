@@ -1,0 +1,5 @@
+{
+  "description": "Opening message with no language clue, then a Spanish choice (sample data)",
+  "from": "15555550103",
+  "messages": ["?", "2", "Casey Ejemplo", "Quiero instalar un calentador de agua", "Shelbyville", "Solo estoy planeando"]
+}

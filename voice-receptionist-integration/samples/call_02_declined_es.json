@@ -1,0 +1,9 @@
+{
+  "description": "Llamada en español: la persona no acepta la grabación (datos de ejemplo)",
+  "events": [
+    {"type": "call_started", "call_id": "call-demo-002", "language": "es", "caller_number": "555-0188"},
+    {"type": "caller_utterance", "call_id": "call-demo-002", "text": "No, prefiero que no."},
+    {"type": "caller_utterance", "call_id": "call-demo-002", "text": "Bueno, me llamo Alex Ejemplo y necesito una reparación"},
+    {"type": "call_ended", "call_id": "call-demo-002"}
+  ]
+}

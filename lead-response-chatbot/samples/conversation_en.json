@@ -1,0 +1,14 @@
+{
+  "description": "English after-hours enquiry, urgent repair (sample data)",
+  "language": "en",
+  "messages": [
+    "Hi, are you open right now?",
+    "My water heater is leaking in the garage.",
+    "Jordan Sample",
+    "Springfield",
+    "Today if possible",
+    "jordan.sample@example.com",
+    "How much will it cost?",
+    "Thanks, bye"
+  ]
+}

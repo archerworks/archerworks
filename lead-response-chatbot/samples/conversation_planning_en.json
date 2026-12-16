@@ -1,0 +1,13 @@
+{
+  "description": "English enquiry that is only planning ahead and asks for a person (sample data)",
+  "language": "en",
+  "messages": [
+    "Hello",
+    "I'm thinking about replacing a fence next year.",
+    "Sam Placeholder",
+    "Shelbyville",
+    "Just planning, no rush",
+    "555-0199",
+    "Can I talk to a person?"
+  ]
+}

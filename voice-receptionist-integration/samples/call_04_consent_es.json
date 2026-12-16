@@ -1,0 +1,13 @@
+{
+  "description": "Llamada en español con consentimiento; se resume el lead (datos de ejemplo)",
+  "events": [
+    {"type": "call_started", "call_id": "call-demo-004", "language": "es", "caller_number": "555-0155"},
+    {"type": "caller_utterance", "call_id": "call-demo-004", "text": "Sí, de acuerdo"},
+    {"type": "caller_utterance", "call_id": "call-demo-004", "text": "Casey Ejemplo"},
+    {"type": "caller_utterance", "call_id": "call-demo-004", "text": "Tengo una fuga debajo del fregadero"},
+    {"type": "caller_utterance", "call_id": "call-demo-004", "text": "Riverton"},
+    {"type": "caller_utterance", "call_id": "call-demo-004", "text": "Esta semana"},
+    {"type": "caller_utterance", "call_id": "call-demo-004", "text": "555-0155"},
+    {"type": "call_ended", "call_id": "call-demo-004"}
+  ]
+}

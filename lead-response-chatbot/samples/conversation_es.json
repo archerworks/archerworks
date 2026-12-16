@@ -1,0 +1,13 @@
+{
+  "description": "Consulta en español fuera de horario, esta semana (datos de ejemplo)",
+  "language": "es",
+  "messages": [
+    "Hola, buenas noches. ¿Cuál es su horario?",
+    "Necesito reparar la puerta del garaje.",
+    "Alex Ejemplo",
+    "Riverton",
+    "Esta semana",
+    "555-0142",
+    "Adiós"
+  ]
+}

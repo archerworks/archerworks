@@ -1,0 +1,5 @@
+{
+  "description": "Consulta por WhatsApp en español (datos de ejemplo, número 555 ficticio)",
+  "from": "15555550102",
+  "messages": ["Hola, necesito ayuda", "Alex Ejemplo", "Se dañó el aire acondicionado", "Riverton", "Esta semana", "STOP"]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "chat_id": "stranger-chat",
+    "text": "YES"
+  },
+  {
+    "chat_id": "owner",
+    "text": "EDIT make it shorter"
+  },
+  {
+    "chat_id": "owner",
+    "text": "YES"
+  },
+  {
+    "chat_id": "owner",
+    "text": "NEXT"
+  },
+  {
+    "chat_id": "owner",
+    "text": "STATUS"
+  }
+]

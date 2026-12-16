@@ -1,0 +1,13 @@
+{
+  "description": "English caller agrees to recording; lead is summarized (sample data)",
+  "events": [
+    {"type": "call_started", "call_id": "call-demo-001", "language": "en", "caller_number": "555-0177"},
+    {"type": "caller_utterance", "call_id": "call-demo-001", "text": "Yes, that's fine."},
+    {"type": "caller_utterance", "call_id": "call-demo-001", "text": "Jordan Sample"},
+    {"type": "caller_utterance", "call_id": "call-demo-001", "text": "My water heater stopped working"},
+    {"type": "caller_utterance", "call_id": "call-demo-001", "text": "Springfield"},
+    {"type": "caller_utterance", "call_id": "call-demo-001", "text": "As soon as possible"},
+    {"type": "caller_utterance", "call_id": "call-demo-001", "text": "Use the number I'm calling from"},
+    {"type": "call_ended", "call_id": "call-demo-001"}
+  ]
+}

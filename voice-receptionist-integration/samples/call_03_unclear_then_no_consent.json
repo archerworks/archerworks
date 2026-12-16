@@ -1,0 +1,9 @@
+{
+  "description": "Caller never clearly says yes; treated as no consent (sample data)",
+  "events": [
+    {"type": "call_started", "call_id": "call-demo-003", "language": "en", "caller_number": "555-0166"},
+    {"type": "caller_utterance", "call_id": "call-demo-003", "text": "Who is this?"},
+    {"type": "caller_utterance", "call_id": "call-demo-003", "text": "What? I can't hear you."},
+    {"type": "call_ended", "call_id": "call-demo-003"}
+  ]
+}

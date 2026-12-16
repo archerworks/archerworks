@@ -1,0 +1,76 @@
+[
+  {
+    "lead_id": "demo-sample-001",
+    "source": "website-chat",
+    "language": "en",
+    "name": "Jordan Sample",
+    "need": "My water heater is leaking in the garage.",
+    "location": "Springfield",
+    "timing": "urgent",
+    "timing_text": "Today if possible",
+    "contact": "jordan.sample@example.com",
+    "questions": [
+      "Hi, are you open right now?"
+    ],
+    "flags": [],
+    "received_at": "2026-12-15T23:10:00+00:00"
+  },
+  {
+    "lead_id": "demo-sample-002",
+    "source": "whatsapp",
+    "language": "es",
+    "name": "Alex Ejemplo",
+    "need": "Necesito reparar la puerta del garaje.",
+    "location": "Riverton",
+    "timing": "this_week",
+    "timing_text": "Esta semana",
+    "contact": "555-0142",
+    "questions": [],
+    "flags": [],
+    "received_at": "2026-12-15T23:40:00+00:00"
+  },
+  {
+    "lead_id": "demo-sample-003",
+    "source": "website-chat",
+    "language": "en",
+    "name": "Sam Placeholder",
+    "need": "I'm thinking about replacing a fence next year.",
+    "location": "Shelbyville",
+    "timing": "planning",
+    "timing_text": "Just planning, no rush",
+    "contact": "555-0199",
+    "questions": [],
+    "flags": [],
+    "received_at": "2026-12-16T00:05:00+00:00"
+  },
+  {
+    "lead_id": "demo-sample-004",
+    "source": "voice-receptionist",
+    "language": "en",
+    "name": "Casey Demo",
+    "need": "Kitchen sink is clogged",
+    "location": null,
+    "timing": "urgent",
+    "timing_text": "As soon as possible",
+    "contact": "555-0177",
+    "questions": [],
+    "flags": [],
+    "received_at": "2026-12-16T00:20:00+00:00"
+  },
+  {
+    "lead_id": "demo-sample-005",
+    "source": "website-chat",
+    "language": "en",
+    "name": "Riley Example",
+    "need": "Basement is flooding",
+    "location": "Springfield",
+    "timing": "urgent",
+    "timing_text": "Right now",
+    "contact": "riley.example@example.com",
+    "questions": [],
+    "flags": [
+      "Safety: possible emergency"
+    ],
+    "received_at": "2026-12-16T00:31:00+00:00"
+  }
+]

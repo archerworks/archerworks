@@ -1,0 +1,65 @@
+[
+  {
+    "id": "s-001",
+    "title": "Need a Shopify store for a small solar company",
+    "summary": "Looking to hire someone to build a Shopify store. Budget $600, fixed price.",
+    "source": "upwork",
+    "link": "https://www.upwork.com/jobs/sample-001"
+  },
+  {
+    "id": "s-002",
+    "title": "Landing page para abogado",
+    "summary": "Busco disenador para una pagina web. Presupuesto 400 USD.",
+    "source": "workana",
+    "link": "https://www.workana.com/job/sample-002"
+  },
+  {
+    "id": "s-003",
+    "title": "Simple logo tweak",
+    "summary": "Need someone to fix a logo. Budget $40.",
+    "source": "fiverr",
+    "link": "https://www.fiverr.com/sample-003"
+  },
+  {
+    "id": "s-004",
+    "title": "Website redesign",
+    "summary": "Looking for a freelancer, around $30/hr.",
+    "source": "freelancer",
+    "link": "https://www.freelancer.com/projects/sample-004"
+  },
+  {
+    "id": "s-005",
+    "title": "Top 10 website builders tutorial",
+    "summary": "How to build a website, a course review.",
+    "source": "search",
+    "link": "https://example.com/blog/top-10-website-builders"
+  },
+  {
+    "id": "s-006",
+    "title": "WordPress jobs",
+    "summary": "Browse WordPress jobs",
+    "source": "upwork",
+    "link": "https://www.upwork.com/freelance-jobs/wordpress/"
+  },
+  {
+    "id": "s-007",
+    "title": "Unpaid intern for website",
+    "summary": "Equity only, looking for help with our site.",
+    "source": "search",
+    "link": "https://example.com/post/sample-007"
+  },
+  {
+    "id": "s-008",
+    "title": "Contact form not working",
+    "summary": "My website contact form stopped sending emails.",
+    "source": "referral",
+    "link": ""
+  },
+  {
+    "id": "s-001",
+    "title": "Need a Shopify store for a small solar company",
+    "summary": "Duplicate of s-001.",
+    "source": "upwork",
+    "link": "https://www.upwork.com/jobs/sample-001"
+  }
+]
