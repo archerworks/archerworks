@@ -1,0 +1,31 @@
+# Secrets and local settings
+.env
+.env.*
+*.env
+!.env.example
+*.pem
+*.key
+
+# Runtime output
+outbox/
+output/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
